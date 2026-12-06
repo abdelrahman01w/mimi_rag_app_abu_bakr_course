@@ -3,4 +3,7 @@ uvicorn[standard]==0.40.0
 python-multipart==0.0.22
 pydantic-settings==2.15.0
 aiofiles==25.1.0
-
+langchain==1.5.2
+pymupdf==2.2
+langchain-community==0.4.2
+langchain-text-splitters==1.2.0
